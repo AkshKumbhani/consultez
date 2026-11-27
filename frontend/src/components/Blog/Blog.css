@@ -1,0 +1,203 @@
+.blog-section {
+    position: relative;
+    padding-top: 100px;
+}
+
+.mb-120 {
+    margin-bottom: 120px;
+}
+
+.blog-section .sec-title .badge-title {
+    display: inline-block;
+    background-color: #c6d936;
+    color: #163839;
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blog-section .sec-title .flex-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.blog-section .sec-title .blog-title {
+    font-size: 54px;
+    line-height: 1.1;
+    font-weight: 800;
+    color: #163839;
+    margin: 0;
+}
+
+.blog-section .btn-all {
+    display: inline-block;
+    background-color: #1b3233;
+    color: #fff;
+    padding: 18px 45px;
+    border-radius: 0;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.blog-section .btn-all:hover {
+    background-color: #c6d936;
+    color: #163839;
+}
+
+.blog-slider {
+    padding-bottom: 60px !important;
+}
+
+.blog-card {
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.blog-card .inner-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-card .image-box {
+    position: relative;
+    overflow: hidden;
+    height: 350px;
+    border-radius: 12px 12px 0 0;
+}
+
+.blog-card .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover .image-box img {
+    transform: scale(1.05);
+}
+
+.blog-card .content-box {
+    position: relative;
+    background-color: #fff;
+    padding: 25px 20px;
+    margin: -70px auto 0;
+    width: 85%;
+    z-index: 1;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+}
+
+.blog-card:hover .content-box {
+    background-color: #1b3233;
+}
+
+.blog-card .post-info {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.blog-card .post-info li {
+    font-size: 14px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.4s ease;
+}
+
+.blog-card .post-info li i {
+    color: #c6d936;
+}
+
+.blog-card .post-title {
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.blog-card .post-title a {
+    color: #163839;
+    text-decoration: none;
+    transition: color 0.4s ease;
+}
+
+.blog-card .read-more {
+    display: block;
+}
+
+.blog-card .read-more a {
+    color: #163839;
+    font-weight: 700;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: color 0.4s ease;
+}
+
+/* Hover States for Text */
+.blog-card:hover .post-info li,
+.blog-card:hover .post-title a,
+.blog-card:hover .read-more a {
+    color: #fff;
+}
+
+/* Swiper Pagination Styling */
+.blog-section .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #ccc;
+    opacity: 1;
+}
+
+.blog-section .swiper-pagination-bullet-active {
+    background: #c6d936;
+    width: 12px;
+    height: 12px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+    .blog-section .sec-title .blog-title {
+        font-size: 36px;
+    }
+
+    .blog-section .sec-title .flex-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 767px) {
+    .blog-section {
+        padding-top: 60px;
+    }
+
+    .blog-section .sec-title .blog-title {
+        font-size: 30px;
+    }
+
+    .blog-card .content-box {
+        margin: -40px 10px 0;
+        padding: 25px 20px;
+    }
+
+    .blog-card .post-title {
+        font-size: 18px;
+    }
+}

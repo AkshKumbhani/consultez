@@ -1,0 +1,277 @@
+.news-grid-page-wrapper {
+  background-color: #f8faf7;
+  /* sleek light off-white background */
+}
+
+/* Page Title Banner (reused across template) */
+.news-grid-page-wrapper .page-title {
+  position: relative;
+  padding: 180px 0 110px !important;
+  /* Generous 180px top padding to push it down below the absolute navbar! */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: left;
+  /* Left-aligned per user request */
+}
+
+.news-grid-page-wrapper .page-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 65, 55, 0.85);
+  /* Dark teal overlay to match reference */
+  z-index: 1;
+}
+
+.news-grid-page-wrapper .page-title .auto-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.news-grid-page-wrapper .page-title .title {
+  font-size: 54px !important;
+  color: #fff !important;
+  font-weight: 800 !important;
+  margin: 10px 0 0 0 !important;
+  /* Space it perfectly under the breadcrumbs */
+  text-transform: capitalize;
+  text-align: left !important;
+  position: relative;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.news-grid-page-wrapper .page-breadcrumb {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: flex-start;
+  /* Left-aligned */
+  align-items: center;
+  gap: 8px;
+}
+
+.news-grid-page-wrapper .page-breadcrumb li {
+  font-size: 16px;
+  color: #fff !important;
+  /* Active item is white */
+  font-weight: 600;
+}
+
+.news-grid-page-wrapper .page-breadcrumb li a {
+  color: #c6d936 !important;
+  /* Home link is lime-green */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.news-grid-page-wrapper .page-breadcrumb li a:hover {
+  color: #fff !important;
+}
+
+.news-grid-page-wrapper .page-breadcrumb li::after {
+  content: '>';
+  color: #fff;
+  margin-left: 8px;
+  opacity: 0.7;
+}
+
+.news-grid-page-wrapper .page-breadcrumb li:last-child::after {
+  display: none;
+}
+
+/* News Grid Container */
+.news-grid-section {
+  position: relative;
+  background-color: #f8faf7;
+  padding: 120px 0 90px !important;
+  /* Spacious padding to add proper visual breathing space! */
+}
+
+.news-grid-section .auto-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Reusing and perfecting the Blog Card layout inside the grid */
+.grid-card {
+  margin-bottom: 40px;
+  /* Space between rows */
+}
+
+.grid-card .inner-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.grid-card .image-box {
+  position: relative;
+  overflow: hidden;
+  height: 280px;
+  border-radius: 12px 12px 0 0;
+}
+
+.grid-card .image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.grid-card:hover .image-box img {
+  transform: scale(1.08);
+}
+
+/* Floating Date Badge on Image (Exact matches to reference) */
+.grid-card .post-date {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  /* Positioned at the top-left of the image container! */
+  background-color: #1a4137;
+  /* Dark teal background */
+  color: #fff;
+  /* White text */
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 5px;
+  /* Rounded rectangle */
+  z-index: 3;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+
+.grid-card:hover .post-date {
+  background-color: #c6d936;
+  /* Hover matches primary green */
+  color: #1a4137;
+}
+
+.grid-card .content-box {
+  position: relative;
+  background-color: #fff;
+  padding: 30px 25px;
+  margin: -50px auto 0;
+  width: 90%;
+  z-index: 2;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s ease;
+}
+
+.grid-card:hover .content-box {
+  background-color: #1a4137;
+  /* Dark teal background on hover */
+}
+
+.grid-card .post-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  display: flex;
+  gap: 15px;
+}
+
+.grid-card .post-info li {
+  font-size: 14px;
+  color: #697162;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.4s ease;
+  font-weight: 500;
+}
+
+.grid-card .post-info li i {
+  color: #c6d936;
+}
+
+.grid-card .post-title {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.grid-card .post-title a {
+  color: #1a4137;
+  text-decoration: none;
+  transition: color 0.4s ease;
+}
+
+.grid-card .read-more {
+  display: block;
+}
+
+.grid-card .read-more a {
+  color: #1a4137;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: color 0.4s ease;
+  font-size: 15px;
+}
+
+/* Hover States: Change text to white inside the card */
+.grid-card:hover .post-info li,
+.grid-card:hover .post-title a,
+.grid-card:hover .read-more a {
+  color: #fff;
+}
+
+/* Transition for title and read-more hover links when card is active */
+.grid-card .post-title a:hover {
+  color: #c6d936 !important;
+}
+
+.grid-card .read-more a:hover {
+  color: #c6d936 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .news-grid-page-wrapper .page-title {
+    padding: 150px 0 80px !important;
+  }
+
+  .news-grid-page-wrapper .page-title .title {
+    font-size: 40px !important;
+  }
+
+  .grid-card .image-box {
+    height: 250px;
+  }
+}
+
+@media (max-width: 575px) {
+  .news-grid-page-wrapper .page-title .title {
+    font-size: 32px !important;
+  }
+
+  .grid-card .content-box {
+    width: 92%;
+    padding: 25px 20px;
+  }
+
+  .grid-card .post-title {
+    font-size: 18px;
+  }
+}

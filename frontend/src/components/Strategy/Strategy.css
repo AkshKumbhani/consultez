@@ -1,0 +1,188 @@
+.strategy-section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  background-color: #f9f9f9;
+  position: relative;
+  overflow: hidden;
+}
+
+.sec-shape {
+  position: absolute;
+  right: -200px;
+  top: 0px;
+  width: 450px;
+  z-index: 0;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.sec-shape img {
+  width: 100%;
+  height: auto;
+}
+
+.animation-rotate {
+  animation: rotateGlobe 30s linear infinite;
+}
+
+@keyframes rotateGlobe {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.strategy-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start; /* Important for sticky to work correctly */
+  gap: 50px;
+}
+
+.strategy-image-column {
+  flex: 1;
+  min-width: 300px;
+  margin-top: 80px; /* Align image top with the accordion */
+}
+
+.strategy-text-column {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+  z-index: 1;
+}
+
+.strategy-image-column .image-box {
+  position: relative;
+  border-radius: 20px;
+  /* removed overflow: hidden so overlay can stick out slightly if needed */
+}
+
+.strategy-image-column .image img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+}
+
+.strategy-image-column .info-overlay {
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  max-width: 250px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  z-index: 2;
+  transition: transform 0.1s ease-out; /* Smooth the parallax out slightly */
+}
+
+.strategy-image-column .info-overlay img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.strategy-header {
+  margin-bottom: 40px;
+}
+
+.strategy-header .sub-title {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-color: #c5ea31;
+  color: #1b3b36;
+  padding: 8px 20px;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.strategy-header .section-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #1b3b36;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Accordion Styles */
+.accordion-area {
+  margin-top: 30px;
+}
+
+.accordion-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.accordion-header {
+  margin: 0;
+}
+
+.accordion-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1b3b36;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.accordion-button:focus {
+  outline: none;
+}
+
+.accordion-button .icon {
+  font-size: 24px;
+  color: #1b3b36;
+  transition: transform 0.3s ease;
+}
+
+.accordion-collapse {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.accordion-collapse.show {
+  max-height: 200px; /* Adjust if content is longer */
+}
+
+.accordion-body {
+  padding: 0 30px 30px 30px;
+}
+
+.accordion-body .text {
+  margin: 0;
+  color: #666666;
+  line-height: 1.8;
+}
+
+@media (max-width: 991px) {
+  .strategy-content {
+    flex-direction: column;
+  }
+  
+  .strategy-image-column {
+    position: relative;
+    top: 0;
+  }
+  
+  .strategy-header .section-title {
+    font-size: 36px;
+  }
+}

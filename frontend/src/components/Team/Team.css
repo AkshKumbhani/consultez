@@ -1,0 +1,243 @@
+.team-section {
+  padding-top: 90px;
+  padding-bottom: 120px;
+  background-color: white;
+  /* Assuming a slight background based on typical design */
+  position: relative;
+  overflow: hidden;
+}
+
+.team-shape {
+  position: absolute;
+  left: 0;
+  top: 40%;
+  z-index: 0;
+}
+
+.sway-animation {
+  animation: sway 3s ease-in-out infinite alternate;
+}
+
+@keyframes sway {
+  0% {
+    transform: translateX(-20px) rotate(-5deg);
+  }
+
+  100% {
+    transform: translateX(20px) rotate(5deg);
+  }
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.team-sub-title {
+  color: #1a4242;
+  /* Dark green */
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  background: #c3e246;
+  /* Lime green */
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 30px;
+}
+
+.team-main-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #112a2a;
+  line-height: 1.2;
+}
+
+.team-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -12px;
+  margin-right: -12px;
+}
+
+.team-col {
+  width: 25%;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+@media (max-width: 1200px) {
+  .team-col {
+    width: 50%;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .team-col {
+    width: 100%;
+  }
+}
+
+.team-block {
+  position: relative;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.team-block .inner-box {
+  position: relative;
+}
+
+.team-block .image {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background-color: #eef2f5;
+}
+
+.team-block .image img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+  object-fit: cover;
+  height: auto;
+}
+
+.team-col.hovered .team-block .image img {
+  transform: scale(1.05);
+}
+
+/* Gradient overlay on hover */
+.team-block .image::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(195, 226, 70, 0.9), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.team-col.hovered .team-block .image::before {
+  opacity: 1;
+}
+
+.team-block .content-box {
+  padding: 30px 20px;
+  text-align: center;
+  background-color: #fff;
+  position: relative;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.team-col.hovered .team-block .content-box {
+  background-color: #1a4242;
+}
+
+.team-block .team-socials {
+  position: absolute;
+  right: 30px;
+  top: -20px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-block .team-socials .team-toggle-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #1a4242;
+  /* Dark Green */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 4;
+}
+
+.team-col.hovered .team-block .team-socials .team-toggle-icon {
+  background-color: #c3e246;
+  /* Lime green */
+  color: #1a4242;
+}
+
+.team-block .team-social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+}
+
+.team-col.hovered .team-block .team-social-links {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.team-block .team-social-links li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  color: #1a4242;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.team-block .team-social-links li a:hover {
+  background-color: #c3e246;
+}
+
+.team-block .content-box .name {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.team-block .content-box .name a {
+  text-decoration: none;
+  color: #112a2a;
+  transition: color 0.3s ease;
+}
+
+.team-col.hovered .team-block .content-box .name a {
+  color: #fff;
+}
+
+.team-block .content-box .role {
+  color: #555;
+  font-size: 15px;
+  margin: 0;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.team-col.hovered .team-block .content-box .role {
+  color: #c9caca;
+}
